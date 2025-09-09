@@ -1,0 +1,7 @@
+D:\home\deivis_25332\Documents\Visual Studio 2022\Projeto Soma\bin\Debug\Projeto Soma.exe.config
+D:\home\deivis_25332\Documents\Visual Studio 2022\Projeto Soma\bin\Debug\Projeto Soma.exe
+D:\home\deivis_25332\Documents\Visual Studio 2022\Projeto Soma\bin\Debug\Projeto Soma.pdb
+D:\home\deivis_25332\Documents\Visual Studio 2022\Projeto Soma\obj\Debug\Projeto Soma.csproj.AssemblyReference.cache
+D:\home\deivis_25332\Documents\Visual Studio 2022\Projeto Soma\obj\Debug\Projeto Soma.csproj.CoreCompileInputs.cache
+D:\home\deivis_25332\Documents\Visual Studio 2022\Projeto Soma\obj\Debug\Projeto Soma.exe
+D:\home\deivis_25332\Documents\Visual Studio 2022\Projeto Soma\obj\Debug\Projeto Soma.pdb
